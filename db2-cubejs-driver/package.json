@@ -1,0 +1,34 @@
+{
+  "name": "db2-cubejs-driver",
+  "description": "Cube IBM Db2 database driver",
+  "version": "0.1.0",
+  "private": true,
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "Db2Driver.js",
+    "Db2Query.js",
+    "sqlText.js"
+  ],
+  "scripts": {
+    "test": "jest"
+  },
+  "dependencies": {
+    "ibm_db": "^4.1.1"
+  },
+  "peerDependencies": {
+    "@cubejs-backend/base-driver": ">=1.8.21",
+    "@cubejs-backend/schema-compiler": ">=1.8.21",
+    "@cubejs-backend/shared": ">=1.8.21"
+  },
+  "devDependencies": {
+    "jest": "^29"
+  },
+  "jest": {
+    "testEnvironment": "node"
+  },
+  "license": "Apache-2.0"
+}
